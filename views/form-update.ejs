@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cập nhật user</title>
+  <link rel='stylesheet' href='/stylesheets/style.css' />
+</head>
+<body>
+  <h1>Cập nhật user</h1>
+  <p>ID: <%= user._id %></p>
+  <form action="/update" method="post">
+    <input type="hidden" name="id" value="<%= user._id %>">
+    nhập tên: <input type="text" name="name" value="<%= user.name %>">
+    <br><br>
+    nhập tuổi: <input type="text" name="age" value="<%= user.age %>">
+    <br><br>
+    <button type="submit">Cập nhật người dùng</button>
+  </form>
+</body>
+</html>
